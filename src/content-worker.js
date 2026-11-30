@@ -6,7 +6,7 @@ const posts = [
   {
     "number": 1,
     "title": "Cozinha com ripado",
-    "date": "2026-12-02",
+    "date": "2026-12-09",
     "drive": "1cgShaekjhQDYVtx-70mu0j8ZBscQXlvH",
     "caption": "Uma cozinha que combina com seu estilo e facilita sua rotina. ✨\nO acabamento ripado traz personalidade ao ambiente, enquanto os eletrodomésticos integrados e os armários até o teto proporcionam mais organização e aproveitamento do espaço.\nHá mais de 30 anos, a MVB desenvolve móveis planejados para diferentes espaços, estilos e necessidades.\nVamos planejar sua cozinha?\n📍 Atendemos toda a Baixada Santista.\n#MVBPlanejados #MoveisPlanejados #CozinhaPlanejada #PainelRipado",
     "type": "reel",
@@ -67,7 +67,7 @@ export default {
       const original = await previous.json();
       return Response.json({
         id: "2026-12-02-a-07",
-        label: "2 a 7 de dezembro de 2026",
+        label: "4 a 9 de dezembro de 2026",
         status: "review",
         whatsapp: original.whatsapp,
         ...(original.logo ? { logo: original.logo } : {}),
