@@ -1,3 +1,4 @@
+import armario from "./covers/capa-reel-armario.jpg.js";
 import perguntas from "./covers/capa-reel-perguntas.jpg.js";
 
 const posts = [
@@ -13,9 +14,22 @@ const posts = [
       }
     ],
     "caption": "Vai fazer móveis planejados? Antes de escolher a empresa, veja os projetos entregues e leia as avaliações de quem já comprou.\n\nDá uma olhada nos projetos da MVB aqui no perfil!\n\n📍 Atendemos toda a Baixada Santista\n\nFale com a nossa equipe pelo link da bio.\n\n#MVBPlanejados #MoveisPlanejados #BaixadaSantista"
+  },
+  {
+    "number": 2,
+    "position": 2,
+    "title": "Cozinha planejada para o dia a dia",
+    "type": "reel",
+    "cover": "capa-reel-armario.jpg",
+    "media": [
+      {
+        "drive": "https://drive.google.com/file/d/17H3eESz5Jy0iL3Z80leRd5xpxVGjGzbj/view?usp=sharing"
+      }
+    ],
+    "caption": "Já imaginou preparar o jantar com espaço na bancada e tudo o que você mais usa à mão?\n\nNa MVB, a gente começa o projeto entendendo como você usa o ambiente no dia a dia.\n\n📍 Atendemos toda a Baixada Santista\n\nConte pra nossa equipe o que você quer planejar e peça seu orçamento pelo link da bio.\n\n#MVBPlanejados #CozinhaPlanejada #BaixadaSantista"
   }
 ];
-const covers = { "capa-reel-perguntas.jpg": perguntas };
+const covers = { "capa-reel-perguntas.jpg": perguntas, "capa-reel-armario.jpg": armario };
 const coverSizes = Object.fromEntries(
   Object.entries(covers).map(([name, encoded]) => [name, atob(encoded).length]),
 );
