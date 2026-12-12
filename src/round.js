@@ -53,7 +53,7 @@ export function validateRound(round) {
   if (!/^[1-9]\d{9,14}$/.test(round.whatsapp) || typeof round.whatsapp !== "string") {
     errors.push("Informe o WhatsApp com código do país e DDD, apenas números.");
   }
-  if (!Array.isArray(round.posts) || round.posts.length === 0) errors.push("Adicione pelo menos uma publicação.");
+  if (!Array.isArray(round.posts) || (round.status !== "preview" && round.posts.length === 0)) errors.push("Adicione pelo menos uma publicação.");
 
   function addFile(name, types, label) {
     if (typeof name !== "string" || !mediaNamePattern.test(name) || !Object.hasOwn(types, name.split(".").at(-1))) {
@@ -79,7 +79,7 @@ export function validateRound(round) {
       used.add(value);
     }
     if (typeof post.title !== "string" || !post.title.trim() || /[\r\n]/.test(post.title)) errors.push(`${label}: informe um título em uma linha.`);
-    if ((post.date != null || round.status === "review") && !validDate(post.date)) errors.push(`${label}: use uma data válida no formato AAAA-MM-DD.`);
+    if (post.date != null && !validDate(post.date)) errors.push(`${label}: use uma data válida no formato AAAA-MM-DD.`);
     if (typeof post.caption !== "string" || (round.status === "review" && !post.caption.trim())) errors.push(`${label}: informe a legenda.`);
 
     addFile(post.cover, imageTypes, `${label}, capa`);

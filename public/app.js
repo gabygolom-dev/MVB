@@ -346,6 +346,7 @@ async function start() {
   if (response.status === 404) return showStatus("Abra pelo link da equipe", "Use o link completo de aprovação enviado pela MVB Planejados.");
   if (!response.ok) return showStatus("Rodada indisponível", "A rodada ainda não está disponível para revisão. Tente novamente mais tarde.");
   round = await response.json();
+  if (round.posts.length === 0) return showStatus("Nenhum conteúdo para revisar", "Os próximos conteúdos aparecerão aqui quando estiverem disponíveis.");
   render();
 }
 
