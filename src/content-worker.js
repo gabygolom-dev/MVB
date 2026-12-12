@@ -1,3 +1,4 @@
+import rack from "./covers/capa-reel-rack.jpg.js";
 import projeto from "./covers/capa-reel-projeto.jpg.js";
 import armario from "./covers/capa-reel-armario.jpg.js";
 import perguntas from "./covers/capa-reel-perguntas.jpg.js";
@@ -41,9 +42,22 @@ const posts = [
       }
     ],
     "caption": "Móveis planejados com tecnologia de ponta para precisão nos acabamentos e qualidade premium. Equipe de projetistas experientes, que entendem o que você precisa e encontram as melhores soluções.\n\nTudo isso você encontra na MVB.\n\n📍 Atendemos toda a Baixada Santista\n\nManda uma foto do seu ambiente pelo link da bio e converse com nossa equipe sobre o orçamento.\n\n#MVBPlanejados #MoveisSobMedida #BaixadaSantista"
+  },
+  {
+    "number": 4,
+    "position": 4,
+    "title": "Pós-venda e garantia MVB",
+    "type": "reel",
+    "cover": "capa-reel-rack.jpg",
+    "media": [
+      {
+        "drive": "https://drive.google.com/file/d/1ZndwIrv_cGKPGSRpObchcqfDZTCIyw4b/view?usp=sharing"
+      }
+    ],
+    "caption": "Precisou de ajuda depois da instalação? Pode chamar a gente. 🤝 Na MVB, você conta com acompanhamento pós-venda e 5 anos de garantia nos móveis planejados.\n\n📍 Atendemos toda a Baixada Santista\n\nFale com nossa equipe e peça seu orçamento pelo link da bio.\n\n#MVBPlanejados #MoveisPlanejados #BaixadaSantista"
   }
 ];
-const covers = { "capa-reel-perguntas.jpg": perguntas, "capa-reel-armario.jpg": armario, "capa-reel-projeto.jpg": projeto };
+const covers = { "capa-reel-perguntas.jpg": perguntas, "capa-reel-armario.jpg": armario, "capa-reel-projeto.jpg": projeto, "capa-reel-rack.jpg": rack };
 const coverSizes = Object.fromEntries(
   Object.entries(covers).map(([name, encoded]) => [name, atob(encoded).length]),
 );
