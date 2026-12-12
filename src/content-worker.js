@@ -1,3 +1,4 @@
+import depoimentos from "./covers/capa-reel-depoimentos-original-cards-brancos.jpg.js";
 import rack from "./covers/capa-reel-rack.jpg.js";
 import projeto from "./covers/capa-reel-projeto.jpg.js";
 import armario from "./covers/capa-reel-armario.jpg.js";
@@ -55,9 +56,22 @@ const posts = [
       }
     ],
     "caption": "Precisou de ajuda depois da instalação? Pode chamar a gente. 🤝 Na MVB, você conta com acompanhamento pós-venda e 5 anos de garantia nos móveis planejados.\n\n📍 Atendemos toda a Baixada Santista\n\nFale com nossa equipe e peça seu orçamento pelo link da bio.\n\n#MVBPlanejados #MoveisPlanejados #BaixadaSantista"
+  },
+  {
+    "number": 5,
+    "position": 5,
+    "title": "Depoimentos de clientes da MVB",
+    "type": "reel",
+    "cover": "capa-reel-depoimentos-original-cards-brancos.jpg",
+    "media": [
+      {
+        "drive": "https://drive.google.com/file/d/1JeB1B-LVaYDssamBN0aNU98V1z9eMCye/view?usp=sharing"
+      }
+    ],
+    "caption": "Quer saber como é fazer um projeto com a MVB? 💬\nProcure MVB Ambientes Planejados no Google e veja o que nossos clientes contam sobre o atendimento e a montagem.\n\n📍 Atendemos toda a Baixada Santista\n\nQuando quiser conversar sobre o seu projeto, é só chamar nossa equipe pelo link da bio e pedir um orçamento.\n\n#MVBPlanejados #MoveisPlanejados #BaixadaSantista"
   }
 ];
-const covers = { "capa-reel-perguntas.jpg": perguntas, "capa-reel-armario.jpg": armario, "capa-reel-projeto.jpg": projeto, "capa-reel-rack.jpg": rack };
+const covers = { "capa-reel-perguntas.jpg": perguntas, "capa-reel-armario.jpg": armario, "capa-reel-projeto.jpg": projeto, "capa-reel-rack.jpg": rack, "capa-reel-depoimentos-original-cards-brancos.jpg": depoimentos };
 const coverSizes = Object.fromEntries(
   Object.entries(covers).map(([name, encoded]) => [name, atob(encoded).length]),
 );
