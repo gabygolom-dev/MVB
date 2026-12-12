@@ -1,3 +1,4 @@
+import projeto from "./covers/capa-reel-projeto.jpg.js";
 import armario from "./covers/capa-reel-armario.jpg.js";
 import perguntas from "./covers/capa-reel-perguntas.jpg.js";
 
@@ -27,9 +28,22 @@ const posts = [
       }
     ],
     "caption": "Já imaginou preparar o jantar com espaço na bancada e tudo o que você mais usa à mão?\n\nNa MVB, a gente começa o projeto entendendo como você usa o ambiente no dia a dia.\n\n📍 Atendemos toda a Baixada Santista\n\nConte pra nossa equipe o que você quer planejar e peça seu orçamento pelo link da bio.\n\n#MVBPlanejados #CozinhaPlanejada #BaixadaSantista"
+  },
+  {
+    "number": 3,
+    "position": 3,
+    "title": "Tecnologia e projeto sob medida",
+    "type": "reel",
+    "cover": "capa-reel-projeto.jpg",
+    "media": [
+      {
+        "drive": "https://drive.google.com/file/d/11jYPBWG1Re5Bsr2MXzlps3XYv_Mw35eL/view?usp=sharing"
+      }
+    ],
+    "caption": "Móveis planejados com tecnologia de ponta para precisão nos acabamentos e qualidade premium. Equipe de projetistas experientes, que entendem o que você precisa e encontram as melhores soluções.\n\nTudo isso você encontra na MVB.\n\n📍 Atendemos toda a Baixada Santista\n\nManda uma foto do seu ambiente pelo link da bio e converse com nossa equipe sobre o orçamento.\n\n#MVBPlanejados #MoveisSobMedida #BaixadaSantista"
   }
 ];
-const covers = { "capa-reel-perguntas.jpg": perguntas, "capa-reel-armario.jpg": armario };
+const covers = { "capa-reel-perguntas.jpg": perguntas, "capa-reel-armario.jpg": armario, "capa-reel-projeto.jpg": projeto };
 const coverSizes = Object.fromEntries(
   Object.entries(covers).map(([name, encoded]) => [name, atob(encoded).length]),
 );
